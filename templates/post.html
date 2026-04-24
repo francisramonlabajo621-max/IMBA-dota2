@@ -1,10 +1,10 @@
 {% extends "base.html" %}
-{% block title %}{{ post.title }} • Nexus Arena{% endblock %}
+{% block title %}{{ post.title }} • Ancient Dispatch{% endblock %}
 {% block content %}
 <article class="post">
     <header class="post-hero" style="background-image: url('{{ post.hero_image() }}');">
         <div class="overlay">
-            <p class="post-meta">{{ post.category or 'Esports' }} · {{ post.date_posted.strftime('%B %d, %Y') }}</p>
+            <p class="post-meta">{{ post.category or 'DOTA 2' }} · {{ post.date_posted.strftime('%B %d, %Y') }}</p>
             <h1>{{ post.title }}</h1>
             <p class="post-author">By {{ post.author.username }}</p>
         </div>

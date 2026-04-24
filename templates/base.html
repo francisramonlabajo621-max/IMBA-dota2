@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>{% block title %}Nexus Arena{% endblock %}</title>
+    <title>{% block title %}Ancient Dispatch{% endblock %}</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet">
@@ -13,9 +13,9 @@
     <header class="site-header">
         <div class="brand">
             <a href="{{ url_for('index') }}">
-                <span class="brand-mark">Nexus</span><span class="brand-mark alt">Arena</span>
+                <span class="brand-mark">Ancient</span><span class="brand-mark alt">Dispatch</span>
             </a>
-            <p class="tagline">Daily esports intel for casters, coaches, and fans.</p>
+            <p class="tagline">Daily DOTA 2 intel for drafters, captains, and pub grinders.</p>
         </div>
         <nav>
             <a href="{{ url_for('index') }}">Home</a>
@@ -47,7 +47,7 @@
     </main>
 
     <footer>
-        <p>© {{ current_year }} Nexus Arena · Built for esports storytellers.</p>
+        <p>© {{ current_year }} Ancient Dispatch · Built for DOTA 2 storytellers.</p>
     </footer>
     <script src="{{ url_for('static', filename='theme.js') }}" defer></script>
 </body>

@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% block title %}{{ user_profile.username }} • Nexus Arena{% endblock %}
+{% block title %}{{ user_profile.username }} • Ancient Dispatch{% endblock %}
 {% block content %}
 <section class="profile-hero">
     <div class="avatar">
@@ -8,7 +8,7 @@
     <div>
         <p class="eyebrow">{{ 'You' if current_user.is_authenticated and current_user.id == user_profile.id else 'Contributor' }}</p>
         <h1>{{ user_profile.username }}</h1>
-        <p>Strategy analyst and esports storyteller.</p>
+        <p>DOTA 2 analyst and patch-note storyteller.</p>
         {% if current_user.is_authenticated and current_user.id == user_profile.id %}
             <a class="pill" href="{{ url_for('add_post') }}">Write new post</a>
         {% endif %}
@@ -44,7 +44,7 @@
                             <img src="{{ post.hero_image() }}" alt="{{ post.title }}">
                         </a>
                         <div class="card-body">
-                            <p class="card-meta">{{ post.category or 'Esports' }} · {{ post.date_posted.strftime('%b %d, %Y') }}</p>
+                            <p class="card-meta">{{ post.category or 'DOTA 2' }} · {{ post.date_posted.strftime('%b %d, %Y') }}</p>
                             <h3><a href="{{ url_for('post_detail', post_id=post.id) }}">{{ post.title }}</a></h3>
                             <p>{{ post.summary }}</p>
                             <div class="card-footer">

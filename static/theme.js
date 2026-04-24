@@ -1,5 +1,5 @@
 (() => {
-  const STORAGE_KEY = "nexus-theme";
+  const STORAGE_KEY = "ancient-dispatch-theme";
   const body = document.body;
   const toggle = document.querySelector("[data-theme-toggle]");
 
